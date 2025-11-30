@@ -29,20 +29,42 @@
 		53EB288E2E84AC5A0088D9BE /* ControlaAiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ControlaAiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		53EB28DF2E84B5D20088D9BE /* Exceptions for "ControlaAi" folder in "ControlaAi" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Testes/ControlaAiTests/ControlaAiTests.swift,
+				Testes/ControlaAiUITests/ControlaAiUITests.swift,
+				Testes/ControlaAiUITests/ControlaAiUITestsLaunchTests.swift,
+			);
+			target = 53EB28752E84AC5A0088D9BE /* ControlaAi */;
+		};
+		53EB28E02E84B5D20088D9BE /* Exceptions for "ControlaAi" folder in "ControlaAiTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Testes/ControlaAiTests/ControlaAiTests.swift,
+			);
+			target = 53EB28832E84AC5A0088D9BE /* ControlaAiTests */;
+		};
+		53EB28E12E84B5D20088D9BE /* Exceptions for "ControlaAi" folder in "ControlaAiUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Testes/ControlaAiUITests/ControlaAiUITests.swift,
+				Testes/ControlaAiUITests/ControlaAiUITestsLaunchTests.swift,
+			);
+			target = 53EB288D2E84AC5A0088D9BE /* ControlaAiUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		53EB28782E84AC5A0088D9BE /* ControlaAi */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				53EB28DF2E84B5D20088D9BE /* Exceptions for "ControlaAi" folder in "ControlaAi" target */,
+				53EB28E02E84B5D20088D9BE /* Exceptions for "ControlaAi" folder in "ControlaAiTests" target */,
+				53EB28E12E84B5D20088D9BE /* Exceptions for "ControlaAi" folder in "ControlaAiUITests" target */,
+			);
 			path = ControlaAi;
-			sourceTree = "<group>";
-		};
-		53EB28872E84AC5A0088D9BE /* ControlaAiTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ControlaAiTests;
-			sourceTree = "<group>";
-		};
-		53EB28912E84AC5A0088D9BE /* ControlaAiUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ControlaAiUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,8 +98,6 @@
 			isa = PBXGroup;
 			children = (
 				53EB28782E84AC5A0088D9BE /* ControlaAi */,
-				53EB28872E84AC5A0088D9BE /* ControlaAiTests */,
-				53EB28912E84AC5A0088D9BE /* ControlaAiUITests */,
 				53EB28772E84AC5A0088D9BE /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +150,6 @@
 			dependencies = (
 				53EB28862E84AC5A0088D9BE /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				53EB28872E84AC5A0088D9BE /* ControlaAiTests */,
-			);
 			name = ControlaAiTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +169,6 @@
 			);
 			dependencies = (
 				53EB28902E84AC5A0088D9BE /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				53EB28912E84AC5A0088D9BE /* ControlaAiUITests */,
 			);
 			name = ControlaAiUITests;
 			packageProductDependencies = (
@@ -416,10 +430,11 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 2.5;
 			};
 			name = Debug;
@@ -455,10 +470,11 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 2.5;
 			};
 			name = Release;
